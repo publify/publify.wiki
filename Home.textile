@@ -1,1 +1,4 @@
-Welcome to the typo wiki!
+Welcome to Typo home, here are the links you'll need:
+* "Typo home":http://typosphere.org
+* "Typo blog":http://blog.typosphere.org
+* "Typo demo":http://demo.typosphere.org
