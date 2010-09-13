@@ -6,7 +6,8 @@ h2. Online Demo
 
 h2. Download
 
-* "Latest stable version: 5.4.4":http://rubyforge.org/frs/?group_id=555&release_id=42715 released for Rails 2.3.5
+* "Latest stable version: 5.5":http://rubyforge.org/frs/?group_id=555&release_id=42715 released for Rails 2.3.8
+* Gem install typo
 
 h2. HOWTO
 
