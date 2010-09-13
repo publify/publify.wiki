@@ -1,0 +1,33 @@
+A blacklist of regular expressions for use in the spam filter. To add them, go to your typo blog admin / settings  / blakclist
+Don't touch this if you don't know what you're doing
+
+<pre>
+ringtones
+diethylpropion
+zelgetbasli
+www\.leddisplay\.net\.cn
+www\.LEDdisplay\.net\.cn
+LED
+greatwall
+phentermine
+online.*casino
+online.*gambling
+quick-adult-links
+tramadol
+viagra
+phentermine
+freett.com
+hanmail.net
+warcraft.*gold
+Good design!
+alazopram
+xanax
+nice site
+/Members/derik/
+Nice site!
+Great web site
+Great work!
+Nice work!
+My homepage
+air bed
+</pre>
