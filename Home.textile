@@ -2,3 +2,5 @@ Welcome to Typo home, here are the links you'll need:
 * "Typo home":http://typosphere.org
 * "Typo blog":http://blog.typosphere.org
 * "Typo demo":http://demo.typosphere.org
+* "Plugin list":http://typosphere.org/wiki/typo/Finding_Typo_Plugins
+* "Typo themes":http://typogarden.org/
