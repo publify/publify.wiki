@@ -4,7 +4,7 @@ h2. Online Demo
 
  "Typo demo":http://demo.typosphere.org
 
-h2. Download Typo
+h2. Download
 
 * "Latest stable version: 5.4.3":http://rubyforge.org/frs/?group_id=555&release_id=42715 released for Rails 2.3.5
 
@@ -16,9 +16,8 @@ h2. HOWTO
 * [[Define the number of article in index by HTML or feed]]
 * [[Installing Typo Edge]]
 
-h2. Usual suspects
+h2. Useful Links
 
-Here are the links you'll need:
 * "*Report a bug*":http://fdv.lighthouseapp.com/projects/11171-typo-blog/overview
 * "*Frequently Asked Questions*":http://wiki.github.com/fdv/typo/frequently-asked-questions
 * "Official Typo blog":http://blog.typosphere.org
