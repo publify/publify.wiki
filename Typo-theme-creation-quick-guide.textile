@@ -1,4 +1,4 @@
-Typo offers a very slick and evolved theming engine. It allows theme developers to override every view of the application, or just add their own layout, stylesheet, and let Typo do the job.<br />
+Typo offers a very slick and evolved theme engine. It allows theme developers to override every view of the application, or just add their own layout, stylesheet, and let Typo do the job.<br />
 Many themes at <a href="http://typogarden.org">Typogarden</a> have been developed long before our current theming engine was introduced, letting people believe you can't create complicated themes for Typo. That is, indeed, wrong.
 
 A Typo template is made <em>a minima</em> with 3 main files:
@@ -94,4 +94,4 @@ The importants things are:
     <li><code>render_sidebars</code> displays your sdebar made of Typo plugins.</li>
 </ul>
 
-Here you are. You can now build a standard Typo theme and profit form the great things Typo can provide.
+Here you are. You can now build a standard Typo theme and profit from the great things Typo can provide.
