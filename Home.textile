@@ -4,3 +4,7 @@ Welcome to Typo home, here are the links you'll need:
 * "Typo demo":http://demo.typosphere.org
 * "Plugin list":http://typosphere.org/wiki/typo/Finding_Typo_Plugins
 * "Typo themes":http://typogarden.org/
+
+Typo support:
+* IRC: #typo on irc.freenode.net
+* "Mailing list":http://rubyforge.org/mailman/listinfo/typo-list
