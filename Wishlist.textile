@@ -90,3 +90,14 @@ h3. Satellite Blogs
 
 
 * A way of accessing the blog through a different URL only displaying a restricted set of categories, and with its own front-end look, sidebar content, title, subtitle, etc.  Thus you could have film.myblog.com and rubyonrails.myblog.com be sub-blogs of www.myblog.com, essentially running a film blog, but having a central administration, and a place where your friends can see _all_ of your blog posts.
+
+h3. Multilingual Blog Support
+
+A behavior like this:
+* when someone goes to my blog, and will be recognized as someone speaking one of the languages in which the blog is written or he choices manually a language (by switching to it), then he sees everything only in that language (foreign language elements mixed together, as of my experience are irritating especially when I don't understand them or even cant read them (Chinese etc.)) 
+  * when someone goes to my blog, and will be recognized as someone not speaking one of the languages in which the blog is written, then he sees everything in a language of my choice (by default English) 
+  * every post can be written in many languages (can have many different language versions) 
+  * when it's not in an language currently viewed by the user then it is not shown on the blog 
+  * it can be shown, when the blog author decides this, as an artificially translated blog post (for example by http://translate.google.com)
+Shortly speaking: concise language in UI and content + the ability to public and share content between deferent language versions.
+ 
