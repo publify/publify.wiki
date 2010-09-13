@@ -20,7 +20,7 @@ Begin your installation by checking your web host provides Ruby on Rails hosting
 * Edit the configuration file.
 * Restart your Typo application
 
-h2. Geting Typo 
+h2. Getting Typo 
 
 Just go on "Typo official download page":http://rubyforge.org/frs/?group_id=555 and download the latest release zip file.
 
