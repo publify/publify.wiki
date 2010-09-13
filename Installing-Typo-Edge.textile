@@ -17,3 +17,9 @@ from github gems source (http://gems.github.com):
 
  * datanoise-actionwebservice = 2.2.2
  * mislav-will_paginate = 2.3.7
+
+If you want launch all test in Typo you need 3 other gems from rubyforge gems source :
+
+ * flexmock
+ * rspec
+ * rspec-rails
