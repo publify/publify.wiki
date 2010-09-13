@@ -18,6 +18,7 @@ h2. HOWTO
 * [[Define the number of article in index by HTML or feed]]
 * [[Installing Typo]]
 * [[Installing Typo Edge]]
+* [[Upgrading to Typo 5.3]]
 
 h2. Get some help
 
