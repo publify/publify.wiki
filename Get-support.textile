@@ -1,0 +1,26 @@
+h2. There are a Mailing list of user
+
+A "Mailling list":http://rubyforge.org/mail/?group_id=555 manage by rubyforge is available.
+
+h2. By IRC
+
+We are on IRC. So if you want communicate directly, it's possible
+
+server : irc.freenode.org
+chan : #typo
+
+h2. By mail directly
+
+h3. Frédéric de Villamil
+
+mail : frederic@de-villamil.com
+irc : neuro
+blog : http://t37.net
+language speaking : English, French
+
+h3. Cyril Mougel
+
+mail : cyril.mougel@gmail.com
+irc : shingara
+blog : http://blog.shingara.fr
+language speaking : English, French
