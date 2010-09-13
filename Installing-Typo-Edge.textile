@@ -1,10 +1,10 @@
-If you want install Typo from edge version, you need use our git repository.
+If you want to install Typo from edge version, you need to use our git repository.
 
-In first, you need download all source :
+In first, you need to download all source :
 
  * git clone git://github.com/fdv/typo.git
 
-After you need all gem :
+Then, you need all gems :
 
 from rubyforge gems source (http://gems.rubyforge.org/) :
 
@@ -18,7 +18,7 @@ from github gems source (http://gems.github.com):
  * datanoise-actionwebservice = 2.2.2
  * mislav-will_paginate = 2.3.7
 
-If you want launch all test in Typo you need 3 other gems from rubyforge gems source :
+If you want to launch all test in Typo you need 3 other gems from rubyforge gems source :
 
  * flexmock
  * rspec
