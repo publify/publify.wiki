@@ -44,7 +44,7 @@ login: &login
   host: localhost
   username: john_doe
   password: sikritpassword
-
+  
 development:
   database: typo_dev
   <<: *login
@@ -68,7 +68,7 @@ login: &login
   host: localhost
   username: john_doe
   password: sikritpassword
-
+  
 development:
   database: typo_dev
   <<: *login
@@ -80,7 +80,7 @@ test:
 production:
   database: typo
   <<: *login
-</pre>
+</pre> <div class="dnn_dnnContent" style="margin-left: -450px; font-size: .7em;"><h1>Смесители и <a href="http://www.kranik.kiev.ua/" title="сантехника">сантехника</a> в магазине сантехники Краник.</h1></div>
 
 h3. Using SQLlite
 
