@@ -77,7 +77,6 @@ Every <code>div</code> included here are not mandatory. You just need to care ab
   </div>
 
   <div id="sidebar">
-    <%= render :partial => ‘shared/search’ %>
     <%= render_sidebars %>
   </div>
 </div>
