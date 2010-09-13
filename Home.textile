@@ -1,12 +1,15 @@
 Welcome to Typo home. Typo is a modern blogging software on rails
 
-h2. Typo Demo
+h2. Online Demo
+
  "Typo demo":http://demo.typosphere.org
 
 h2. Download Typo
+
 * "Latest stable version: 5.4.3":http://rubyforge.org/frs/?group_id=555&release_id=42715 released for Rails 2.3.5
 
 h2. HOWTO
+
 * [[Installing Typo]]
 * [[Upgrading to Typo 5.4]]
 * [[Converting some Blog Engine to Typo]]
@@ -14,6 +17,7 @@ h2. HOWTO
 * [[Installing Typo Edge]]
 
 h2. Usual suspects
+
 Here are the links you'll need:
 * "*Report a bug*":http://fdv.lighthouseapp.com/projects/11171-typo-blog/overview
 * "*Frequently Asked Questions*":http://wiki.github.com/fdv/typo/frequently-asked-questions
