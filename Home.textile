@@ -1,5 +1,4 @@
 h2. Download Typo
-
 * "Last stable version : 5.2":http://rubyforge.org/frs/?group_id=555&release_id=25499 released for Rails 2.2
 
 h2. Usual suspects
@@ -15,6 +14,7 @@ Welcome to Typo home, here are the links you'll need:
 h2. HOWTO
 
 * [[Converting some Blog Engine to Typo]]
+* [[Define the number of article in index by HTML or feed]]
 
 h2. Get some help
 
