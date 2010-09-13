@@ -12,6 +12,10 @@ Welcome to Typo home, here are the links you'll need:
 * "Plugin list":http://github.com/fdv/typo/wikis/typo-plugins-list
 * "Typo themes":http://typogarden.org/
 
+h2. HOWTO
+
+* [[Converting some Blog Engine to Typo]]
+
 h2. Get some help
 
 * IRC: #typo on irc.freenode.net
