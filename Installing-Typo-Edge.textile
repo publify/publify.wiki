@@ -23,3 +23,9 @@ If you want launch all test in Typo you need 3 other gems from rubyforge gems so
  * flexmock
  * rspec
  * rspec-rails
+
+To install gems from github:
+
+* gem sources -a http://gems.github.com
+* gem install datanoise-actionwebservice mislav-will_paginate
+   
