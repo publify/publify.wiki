@@ -7,42 +7,8 @@ h2. Features for Typo
 These are features that we'd like to get into the next major Typo release.  
 
 
-h3. Usability
-
-
-* Add a "create" page, specifically for creating new content, and make that the default admin page (discussion point)
-* The admin interface needs work to make it more usable.  It's kind of scary right now.
-
-
-h3. Podcasts and Enclosures
-
-
-* Maintain "podcast metadata":http://phobos.apple.com/static/iTunesRSS.html for each enclosure
-* Show attachments at bottom of article view
-* Generate iTunes-specific RSS feed only including compatible enclosures
-
-
-h3. Trackback / Pinging
-
-
-* Make trackbacks work.
-* Autodiscover trackback urls inside posted links and either automatically trackback to them based on an option, or ask if user would like to include a trackback (at web interface)
-
-
-h3. Caching and Web Serving
-
-
-This may or may not be 4.0 material.
-
-* Explicitly set the file timestamps on cached files so If-Modified-Since works right
-* Set reasonable cache headers to allow the client to cache cachable pages.
-* Fix query-string caching behavior
-
-
 h3. Comments
 
-
-Some of this is 4.0 material, some may not be.
 
 * Support one or more of the open comment ID systems, like "OpenID":http://www.openid.net. 
 * Act as an [[OpenID]] server as well as a client.
@@ -53,38 +19,17 @@ Some of this is 4.0 material, some may not be.
 h2. Features deferred to a future release
 
 
-None of this are big priorities right now.  If someone steps up with code in time for 4.0, then we'll probably include them, but we won't hold the release up waiting for them.
-
 
 h3. Tag Support
 
-
-* Add smart tag autocompletion in editor
 * Add tag renaming/merging interface, like flickr (suppose you have tags for "book" and "books", and you'd like them both to be "book")
 
-
-h3. Performance
-
-
-* Make Typo run faster.  Right now it does a lot of unnecessary queries, and we can easily trim those down.  Go watch the logs sometime--it's scary how many little queries we're doing.  (Some work has been done on this)
-
-
-h3. Themes
-
-
-Themes can override views as of r578
-
-* Build theme download website
-* Possibly allow theme download and installation from inside the typo theme admin page (#446)
 
 
 h3. Users and Blogs
 
 
-People are working on this; it might make it in time for 4.0, but we won't hold up the release.
-
 * Allow multiple blogs (#343)
-* Allow users without full admin privs (#288) (related to some of the comment work)
 
 
 h3. Sidebars
@@ -138,7 +83,6 @@ h3. Photo/Album Support
 h3. Author Pages
 
 
-* a filtered view which allows seeing content posted only by a specific author (this would allow essentialy sharing a common blog between multiple people and still being able to see a personal version)
 * this would tie in with my request above, the Photo support, allowing to see only that person's image albums
 
 
