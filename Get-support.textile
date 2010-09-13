@@ -13,14 +13,14 @@ h2. By mail directly
 
 h3. Frédéric de Villamil
 
-mail : frederic@de-villamil.com
-irc : neuro
-blog : http://t37.net
-language speaking : English, French
+ * mail : frederic@de-villamil.com
+ * irc : neuro
+ * blog : http://t37.net
+ * language speaking : English, French
 
 h3. Cyril Mougel
 
-mail : cyril.mougel@gmail.com
-irc : shingara
-blog : http://blog.shingara.fr
-language speaking : English, French
+ * mail : cyril.mougel@gmail.com
+ * irc : shingara
+ * blog : http://blog.shingara.fr
+ * language speaking : English, French
