@@ -10,6 +10,7 @@ Welcome to Typo home, here are the links you'll need:
 * "Typo demo":http://demo.typosphere.org
 * "Plugin list":http://github.com/fdv/typo/wikis/typo-plugins-list
 * "Typo themes":http://typogarden.org/
+* "Frequently Asked Questions":http://wiki.github.com/fdv/typo/frequently-asked-questions
 
 h2. Get some help
 
