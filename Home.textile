@@ -1,5 +1,6 @@
 h2. Download Typo
 * "Last stable version : 5.2":http://rubyforge.org/frs/?group_id=555&release_id=25499 released for Rails 2.2
+* "Last testing version : 5.2.98":http://rubyforge.org/frs/?group_id=555&release_id=32223 released for Rails 2.2
 
 h2. Usual suspects
 
