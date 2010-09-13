@@ -8,3 +8,5 @@ Welcome to Typo home, here are the links you'll need:
 Typo support:
 * IRC: #typo on irc.freenode.net
 * "Mailing list":http://rubyforge.org/mailman/listinfo/typo-list
+
+[[Rake db:migrate error]]
