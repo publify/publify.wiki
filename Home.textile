@@ -5,12 +5,12 @@ h2. Download Typo
 h2. Usual suspects
 
 Welcome to Typo home, here are the links you'll need:
-* "Report a bug":http://typo.lighthouseapp.com/projects/11171-typo-blog/overview
+* "*Report a bug*":http://typo.lighthouseapp.com/projects/11171-typo-blog/overview
+* "*Frequently Asked Questions*":http://wiki.github.com/fdv/typo/frequently-asked-questions
 * "Official Typo blog":http://blog.typosphere.org
 * "Typo demo":http://demo.typosphere.org
 * "Plugin list":http://github.com/fdv/typo/wikis/typo-plugins-list
 * "Typo themes":http://typogarden.org/
-* "Frequently Asked Questions":http://wiki.github.com/fdv/typo/frequently-asked-questions
 
 h2. Get some help
 
