@@ -31,6 +31,7 @@ Now, add the method with the help text for your macro
 def self.help_text
   %{
 You can use `<typo:helloworld>` to have a stupid javascript pop up saying "hello world" }
+end
 </pre>
 
 Now, create your macro filter which does all the work:
