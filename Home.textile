@@ -1,5 +1,5 @@
 h2. Download Typo
-* "Latest stable version : 5.4.3":http://rubyforge.org/frs/?group_id=555&release_id=42715 released for Rails 2.3.5
+* "Latest stable version: 5.4.3":http://rubyforge.org/frs/?group_id=555&release_id=42715 released for Rails 2.3.5
 
 h2. Usual suspects
 
