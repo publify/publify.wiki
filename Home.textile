@@ -15,6 +15,7 @@ h2. HOWTO
 
 * [[Converting some Blog Engine to Typo]]
 * [[Define the number of article in index by HTML or feed]]
+* [[Installing Typo]]
 
 h2. Get some help
 
