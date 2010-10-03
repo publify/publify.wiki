@@ -4,7 +4,7 @@ Being around since March 2005, Typo is (probably) the oldest blogging platform i
 
 h2. Online Demo
 
- "Typo demo":http://demo.typosphere.org
+Our "online demo":http://demo.typosphere.org is running the latest development version so may be ahead of time on the Gem.
 
 h2. Download
 
