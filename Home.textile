@@ -1,6 +1,6 @@
 Welcome to Typo home. 
 
-Being around since March 2005, Typo is (probably) the oldest blogging platform in Rails. It has a full set of feature you would expect from such an engine, powerful SEO capabilities and full themes and plugin extension. It is available at http://wiki.github.com/fdv/typo/ as a gem or source tarball.
+Since Typo has been in existence since March 2005, it is likely the oldest blogging platform in Rails. It has a full set of features you would expect from such an engine, which include powerful SEO capabilities, full themes, and plug-in extensions. It is available at http://wiki.github.com/fdv/typo/ as a gem or source tarball.
 
 h2. Online Demo
 
