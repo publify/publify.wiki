@@ -1,7 +1,0 @@
-Before installing Typo, you need to check that your web hosting provider supports Ruby on Rails application. Most of them don't, so choose them carefuly. 
-
-For a list of requirements on your web host, see Hosting Typo.
-
-You also need some personal skills, like using a text editor to edit the configuration file. Anything such as Notepad, Textedit or vi will do. You will also need to be able to use a FTP program to upload files, or some command line to install Typo through our nice installer. Common FTP clients are FileZilla, Transmit, or just FTP.
-
-That's it! Now you are all set to go on and [[install typo from sources]] or [[install Typo with typo installer]].
