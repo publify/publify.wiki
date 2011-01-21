@@ -2,6 +2,8 @@ Welcome to Typo home.
 
 Since Typo has been in existence since March 2005, it is likely the oldest blogging platform in Rails. It has a full set of features you would expect from such an engine, which include powerful SEO capabilities, full themes, and plug-in extensions. You can download Typo as a source "tarball":http://typosphere.org/stable.tgz or "zip file":http://typosphere.org/stable.zip.
 
+Typo is (more or less) translated in: Danish, German, English, Spanish (Mexican), French, Hebrew, Italian, Japanese, Lituanian, Deutch, Polish, Romanian, Chinese (traditional)
+
 !http://blog.typosphere.org/download-typo.png(Download Typo)!:http://typosphere.org/stable.tgz
 
 h2. Online Demo
