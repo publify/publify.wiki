@@ -15,7 +15,7 @@ h2. HOWTO
 * [[Installing Typo]]
 * [[Upgrading to Typo 6.0]]
 * [[Converting some Blog Engine to Typo]]
-* [[Define the number of article in index by HTML or feed]]
+* [[Defining the number of articles shown on the index or in the feed]]
 * [[Installing Typo Edge]]
 * [[Installing Typo on Debian and Ubuntu]]
 
