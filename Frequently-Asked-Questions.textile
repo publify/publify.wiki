@@ -2,14 +2,14 @@ h3. How can I get rid of the visual editor ?
 
 Every user can chose his favourite editor as well as text filters he want to use. To change your default editor, just log in your admin => users, edit your profile, and select the editor you want. Then save your profile, you're ready to write.
 
-h3. How define the number of article in your index page ?
+h3. How can I set the number of articles on the index page?
 
 [[Define the number of article in index by HTML or feed]]
 
-h3. How define the number of article in your feed RSS ?
+h3. How can I set the number of article in my RSS or Atom feed?
 
 [[Define the number of article in index by HTML or feed]]
 
-h3. How define if all content are define in your article or not ?
+h3. How can I set if the entire article is shown in the feed or not?
 
 [[Define the number of article in index by HTML or feed]]
