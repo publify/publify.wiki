@@ -10,6 +10,6 @@ h3. How can I set the number of article in my RSS or Atom feed?
 
 [[Define the number of article in index by HTML or feed]]
 
-h3. How can I set if the entire article is shown in the feed or not?
+h3. How can I set if the entire article is shown in the feed?
 
 [[Define the number of article in index by HTML or feed]]
