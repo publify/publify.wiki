@@ -4,12 +4,12 @@ Every user can chose his favourite editor as well as text filters he want to use
 
 h3. How can I set the number of articles on the index page?
 
-[[Define the number of article in index by HTML or feed]]
+[[Defining the number of articles shown on the index or in the feed]]
 
 h3. How can I set the number of article in my RSS or Atom feed?
 
-[[Define the number of article in index by HTML or feed]]
+[[Defining the number of articles shown on the index or in the feed]]
 
 h3. How can I set if the entire article is shown in the feed?
 
-[[Define the number of article in index by HTML or feed]]
+[[Defining the number of articles shown on the index or in the feed]]
