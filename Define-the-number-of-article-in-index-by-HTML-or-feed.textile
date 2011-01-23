@@ -1,8 +1,0 @@
-If you want define the number of article in your index, you can define in Read configuration part :
-
-administration -> configuration -> read.
-
-You can define the number of article in index. But you can define the number of article in your rss/atom feed.
-
-In this part you can define if the article is complete or not in your feed RSS.
-
