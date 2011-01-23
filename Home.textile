@@ -17,6 +17,7 @@ h2. HOWTO
 * [[Converting some Blog Engine to Typo]]
 * [[Define the number of article in index by HTML or feed]]
 * [[Installing Typo Edge]]
+* [[Installing Typo on Debian and Ubuntu]]
 
 h2. Useful Links
 
