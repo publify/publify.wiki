@@ -2,6 +2,10 @@ To get Typo running on Debian or Ubuntu, you first need to install some packages
 
 > `sudo apt-get install ruby1.8 ruby1.8-dev rubygems1.8`
 
+You'll need rake, too:
+
+> `sudo apt-get install rake`
+
 You will also need some development packages to install some of the gems Typo depends on:
 
 > `sudo apt-get install libxslt1-dev`
