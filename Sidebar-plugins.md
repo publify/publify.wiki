@@ -4,8 +4,6 @@ To install a Typo plugin, download the plugin archive and extract it into your T
 
 Then restart your Typo application.
 
-# Sidebar Plugins
-
 ## Future Articles Sidebar
 Displays a list of articles published in the future. [Download plugin] (https://github.com/typoplugins/future_articles_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/future_articles_sidebar.git)  
 Author: E-tobi
