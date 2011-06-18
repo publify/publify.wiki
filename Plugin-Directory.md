@@ -26,3 +26,11 @@ Author: Frédéric de Villamil
 Display your travels from 43 Places. [Download plugin] (https://github.com/typoplugins/fortythreeplaces_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/fortythreeplaces_sidebar.git)  
 Author: Typo Team
 
+## 43 Things Sidebar
+Display your list from 43 Things. [Download plugin] (https://github.com/typoplugins/fortythree_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/fortythree_sidebar.git)  
+Author: Typo Team
+
+## Blogmarks Sidebar
+Display your latest bookmarks from Blogmarks. [Download plugin] (https://github.com/typoplugins/blogmarks_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/blogmarks_sidebar.git)  
+Author: Frédéric de Villamil
+
