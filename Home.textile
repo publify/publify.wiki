@@ -19,13 +19,18 @@ h2. HOWTO
 * [[Installing Typo Edge]]
 * [[Installing Typo on Debian and Ubuntu]]
 
+h2. Enhance your blog
+* "Themes catalogue":http://typogarden.org/
+* [[Sidebar plugins]]
+* [[In Page Plugins]]
+
+
+
 h2. Useful Links
 
 * "*Report a bug*":http://fdv.lighthouseapp.com/projects/11171-typo-blog/overview
 * "*Frequently Asked Questions*":http://wiki.github.com/fdv/typo/frequently-asked-questions
 * "Official Typo blog":http://blog.typosphere.org
-* [[Sidebar plugins]]
-* "Typo themes":http://typogarden.org/
 
 h2. Get help
 
