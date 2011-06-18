@@ -34,3 +34,15 @@ Author: Typo Team
 Display your latest bookmarks from Blogmarks. [Download plugin] (https://github.com/typoplugins/blogmarks_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/blogmarks_sidebar.git)  
 Author: Frédéric de Villamil
 
+## Diigo Sidebar
+Display your latest bookmarks from Diigo. [Download plugin] (https://github.com/typoplugins/diigo_sidebar_plugin/zipball/master) – [Install URL](https://github.com/typoplugins/diigo_sidebar_plugin.git)  
+Author: Frédéric de Villamil
+
+## Delicious Sidebar
+Display your latest bookmarks from Delicious. [Download plugin] (https://github.com/typoplugins/delicious_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/delicious_sidebar.git)  
+Author: Typo Team
+
+## Backpack Sidebar
+Display your latest items from Backpackit. [Download plugin] (https://github.com/typoplugins/backpack_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/backpack_sidebar.git)  
+Author: Frédéric de Villamil
+
