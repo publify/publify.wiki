@@ -46,3 +46,15 @@ Author: Typo Team
 Display your latest items from Backpackit. [Download plugin] (https://github.com/typoplugins/backpack_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/backpack_sidebar.git)  
 Author: Frédéric de Villamil
 
+## Audioscrobbler Sidebar
+Display your latest items from Last.fm. [Download plugin] (https://github.com/typoplugins/audioscrobbler_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/audioscrobbler_sidebar.git)  
+Author: Typo Team
+
+## AIM Presence Sidebar
+Display your presence on AOL Messenger. [Download plugin] (https://github.com/typoplugins/aimpresence_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/aimpresence_sidebar.git)  
+Author: Typo Team
+
+## Upcoming Sidebar
+Display your events from Upcoming.org. [Download plugin] (https://github.com/typoplugins/upcoming_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/upcoming_sidebar.git)  
+Author: Typo Team
+
