@@ -11,6 +11,18 @@ Displays a list of articles published in the future. [Download plugin] (https://
 Author: E-tobi
 
 ## Recent Posts Sidebar
-Display the lastes posts in the blog sidebar. [Download plugin] (https://github.com/typoplugins/recentposts_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/recentposts_sidebar/future_articles_sidebar.git)  
+Display the lastes posts in the blog sidebar. [Download plugin] (https://github.com/typoplugins/recentposts_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/recentposts_sidebar.git)  
 Author: Frédéric de Villamil
+
+## Top Commenters Sidebar
+Display the top commenters in the blog sidebar. [Download plugin] (https://github.com/typoplugins/topcomments_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/topcomments_sidebar.git)  
+Author: Frédéric de Villamil
+
+## Recent Comments Sidebar
+Display the latest comments in the blog sidebar. [Download plugin] (https://github.com/typoplugins/recent_comments_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/recent_comments_sidebar.git)  
+Author: Frédéric de Villamil
+
+## 43 Places Sidebar
+Display your travels from 43 Places. [Download plugin] (https://github.com/typoplugins/fortythreeplaces_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/fortythreeplaces_sidebar.git)  
+Author: Typo Team
 
