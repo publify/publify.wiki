@@ -16,7 +16,11 @@ Author: Frédéric de Villamil
 This plugin allow you to build your SEO internal linking displaying links from your articles tagging. Instead of having your tag links pointing to useless tag pages, they will point to articles using these words the most. [Download plugin] (https://github.com/typoplugins/Typo-Internal-Linker/zipball/master) – [Install URL](https://github.com/typoplugins/Typo-Internal-Linker.git)  
 Author: Frédéric de Villamil
 
-## Typo Enclosure On Steroids
+## Typo Related Posts
 This small plugin just displays related posts to the current article. [Download plugin] (https://github.com/typoplugins/typo_related_posts/zipball/master) – [Install URL](https://github.com/typoplugins/typo_related_posts.git)  
+Author: Frédéric de Villamil
+
+## Typo Social Bookmarks
+Social Bookmark is a rails port of Wordpress Social Bookmark plugin by Apostolos Dountsis. [Download plugin] (https://github.com/typoplugins/social_bookmark/zipball/master) – [Install URL](https://github.com/typoplugins/social_bookmark.git)  
 Author: Frédéric de Villamil
 
