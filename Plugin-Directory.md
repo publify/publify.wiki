@@ -58,3 +58,11 @@ Author: Typo Team
 Display your events from Upcoming.org. [Download plugin] (https://github.com/typoplugins/upcoming_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/upcoming_sidebar.git)  
 Author: Typo Team
 
+## Tada List Sidebar
+Display your latest items from Tadalist. [Download plugin] (https://github.com/typoplugins/tada_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/tada_sidebar.git)  
+Author: Typo Team
+
+## Flickr Sidebar
+Display pictures from a Flickr stream. [Download plugin] (https://github.com/typoplugins/flickr_sidebar/zipball/master) – [Install URL](https://github.com/typoplugins/flickr_sidebar.git)  
+Author: Typo Team
+
