@@ -24,7 +24,7 @@ h2. Useful Links
 * "*Report a bug*":http://fdv.lighthouseapp.com/projects/11171-typo-blog/overview
 * "*Frequently Asked Questions*":http://wiki.github.com/fdv/typo/frequently-asked-questions
 * "Official Typo blog":http://blog.typosphere.org
-* "*Plugin directory*":http://plugins.typosphere.org
+* [[Sidebar plugins]]
 * "Typo themes":http://typogarden.org/
 
 h2. Get help
