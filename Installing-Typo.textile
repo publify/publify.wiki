@@ -37,6 +37,7 @@ Rename your Typo install config/database.yml.example into database.yml, and open
 Then, upload your database.yml file on your Typo installation config directory.
 
 Next run rake db:migrate, and restart your Typo web application.
+<pre><code>rake db:migrate</code></pre>
 
 h3. Using MySQL
 
