@@ -108,3 +108,13 @@ test:
   database: ":memory"
   <<: *login
 </pre>
+
+h2. Troubleshooting
+
+Since Typo 6.0.4, you may encounter this kind of error:
+
+<pre>
+  rake aborted! uninitialized constant Rake::DSL
+</pre>
+
+The problem is due to a too old rake version. Bundler should take care of that, but if you have a rake installed by another way than gem, it can overtake the gem version. Please uninstall that rake, or prefix your rake call with the path to your gem rake binary.
