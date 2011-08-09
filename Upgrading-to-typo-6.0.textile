@@ -28,7 +28,7 @@ h2. UPGRADING
 
 Upgrading should be a really easy process, depending on how you installed your typo first.
 First, stop your Typo installation. As Typo installer does not exist anymore you won't be able to use typo start / stop anymore.
-I assume you're running typo on a production environment, so firt run:
+I assume you're running typo on a production environment, so first run:
 <pre><code>$ export RAILS_ENV=production</code></pre>
 
 Then, rename your whole Typo directory to some safe place and replace it with the new one.
