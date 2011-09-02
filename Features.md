@@ -2,6 +2,8 @@ The following list shows the main feature that come standard with Typo. However,
 
 ### Avatar providers
 
+Typo shows people commenting your articles photo if they use one of the popular avatar providers. Typo currently support [Gravatar](http://gravatar.com) (Globally Recognized Avatar).
+
 ### Built in spam protection
 
 ### Comments
