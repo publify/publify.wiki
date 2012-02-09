@@ -28,7 +28,7 @@ h2. Enhance your blog
 
 h2. Useful Links
 
-* "*Report a bug*":http://fdv.lighthouseapp.com/projects/11171-typo-blog/overview
+* "*Report a bug*":https://github.com/fdv/typo/issues
 * "*Frequently Asked Questions*":http://wiki.github.com/fdv/typo/frequently-asked-questions
 * "Official Typo blog":http://blog.typosphere.org
 
