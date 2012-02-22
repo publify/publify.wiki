@@ -20,11 +20,8 @@ h2. HOWTO
 * [[Installing Typo on Debian and Ubuntu]]
 
 h2. Enhance your blog
-* "Themes catalogue":http://typogarden.org/
 * [[Sidebar plugins]]
 * [[In Page Plugins]]
-
-
 
 h2. Useful Links
 
