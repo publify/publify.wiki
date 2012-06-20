@@ -24,15 +24,15 @@ Begin your installation by checking your web host provides Ruby on Rails hosting
 
 h2. Getting Typo 
 
-Just download Typo as a   "tarball":http://typosphere.org/stable.tgz or "zip fille"http://typosphere.org/stable.tgz 
+Just download Typo as a "tarball":http://typosphere.org/stable.tgz or "zip file":http://typosphere.org/stable.tgz 
 
-Unzip Typo archive, and open your FTP client and upload Typo on your web hosting, using the account information you were given at subscription time.
+Extract the Typo archive, and open your FTP client and upload Typo on your web host using the account information you were given at subscription time. Then, log in to your shell and cd to the directory where you uploaded Typo.
 Run Bundle:
 <pre><code>bundle install</code></pre>
 
 h2. Configuring Typo
 
-Rename your Typo install config/database.yml.example into database.yml, and open it with your favourite text editor. Use your database information you were given by your web hosting.
+Rename your Typo install config/database.yml.example to database.yml, and open it with your favourite text editor. Use your database information you were given by your web host.
 
 Then, upload your database.yml file on your Typo installation config directory.
 
@@ -67,7 +67,7 @@ production:
 
 h3. Using PgSQL
 
-If you're using PgSQL, set the adapter line as "postgresql", and your databse name on the "production" line. If your web hosting company has granted you with development and test databses, just fill in the appropriate lines.
+If you're using PgSQL, set the adapter line as "postgresql", and your database name on the "production" line. If your web hosting company has granted you with development and test databses, just fill in the appropriate lines.
 
 <pre>
 login: &login
@@ -89,9 +89,9 @@ production:
   <<: *login
 </pre> 
 
-h3. Using SQLlite
+h3. Using SQLite
 
-If your hosting company has not given you any databse, change quickly! But don't panic, you can still use Typo. Get your favourite towell and just fill in your database.yml file this way :
+If your hosting company has not given you any database, change quickly! But don't panic, you can still use Typo. Get your favourite towel and just fill in your database.yml file this way:
 
 <pre>
 login: &login
