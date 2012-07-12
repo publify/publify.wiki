@@ -27,14 +27,15 @@ h2. Getting Typo
 Just download Typo as a "tarball":http://typosphere.org/stable.tgz or "zip file":http://typosphere.org/stable.tgz 
 
 Extract the Typo archive, and open your FTP client and upload Typo on your web host using the account information you were given at subscription time. Then, log in to your shell and cd to the directory where you uploaded Typo.
-Run Bundle:
-<pre><code>bundle install</code></pre>
 
 h2. Configuring Typo
 
-Rename your Typo install config/database.yml.example to database.yml, and open it with your favourite text editor. Use your database information you were given by your web host.
+In the install/config directory, there are starter datbase.yml.<database_name> files for popular servers.  Copy the appropriate one to database.yml and open it with your favourite text editor. Use your database information you were given by your web host.  Make sure the database you specify is available (it needs to be created separately).
 
 Then, upload your database.yml file on your Typo installation config directory.
+
+Run Bundle:
+<pre><code>bundle install</code></pre>
 
 Next run rake db:migrate, and restart your Typo web application.
 <pre><code>rake db:migrate</code></pre>
