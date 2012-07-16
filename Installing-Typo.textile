@@ -10,6 +10,7 @@ h2. Table of Contents
 ** "With Mysql":#configuringTypoWithMySQL
 ** "With PGSQL":#configuringTypoWithPgSQL
 ** "With SQLite":#configuringTypoWithSQLite
+* "Setup your first Typo blog":#setupYourTypoBlog
 * "Troubleshooting":#troubleShooting
 
 <h2 id='ThingsToKnow'>Things to know before you begin</h2>
@@ -121,6 +122,12 @@ test:
   database: ":memory"
   <<: *login
 </pre>
+
+<h2 id="setupYourTypoBlog">Setup your first Typo blog</h2>
+
+Congratulation, at that point, all you need is to take your favorite browser and go to http://your.typo.blog. You will be redirected to Typo 1 easy step setup. Fill in your blog name, your email address and you're done!
+
+!https://github.com/fdv/typo/raw/master/doc/images/Installing-Typo-001.jpg(Typo setup)!
 
 <h2 id="troubleShooting">Troubleshooting</h2>
 
