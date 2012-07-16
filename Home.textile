@@ -10,7 +10,7 @@ h2. Online Demo
 
 Our "online demo":http://demo.typosphere.org is running the latest development version so may be ahead of time on the Gem.
 
-h2. HOWTO
+h2. User's guide
 
 * [[Installing Typo]]
 * [[Upgrading to Typo 6.0]]

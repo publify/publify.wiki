@@ -1,10 +1,22 @@
 There are many ways to install Typo. If you're not sure, just ask your web hosting provider, he'll certainly have an answer to this. If you're hosting Typo on a VPS or a dedicated server, you'll want to check our hosting Typo documentation.
 
-h2. Things to know before you begin
+h2. Table of Contents
+
+* "Things to know before you begin":#ThingsToKnow
+** "What you need for the installation":#WhatYouNeed
+** "What you need to do for the installation":#whatYouNeedToDoBefore
+* "Getting Typo":#gettingTypo
+* "Configuring Typo":#configuringTypo
+** "With Mysql":#configuringTypoWithMySQL
+** "With PGSQL":#configuringTypoWithPgSQL
+** "With SQLite":#configuringTypoWithSQLite
+* "Troubleshooting":#troubleShooting
+
+<h2 id='ThingsToKnow'>Things to know before you begin</h2>
 
 Before you begin the install, there are few things you need to have and do.
 
-h3. What you need for the installation
+<h3 id='WhatYouNeed'>What you need for the installation</h3>
 
 You need access to your site and its directory and software to proceed with the installation. These are:
 
@@ -12,7 +24,7 @@ You need access to your site and its directory and software to proceed with the 
 * A text editor
 * Your favourite web browser
 
-h3. What you need to do for the installation
+<h3 id="whatYouNeedToDoBefore">What you need to do for the installation</h3>
 
 Begin your installation by checking your web host provides Ruby on Rails hosting. Then:
 
@@ -22,13 +34,13 @@ Begin your installation by checking your web host provides Ruby on Rails hosting
 * Run the migrations
 * Restart your Typo application
 
-h2. Getting Typo 
+<h2 id="gettingTypo">Getting Typo</h2>
 
 Just download Typo as a "tarball":http://typosphere.org/stable.tgz or "zip file":http://typosphere.org/stable.tgz 
 
 Extract the Typo archive, and open your FTP client and upload Typo on your web host using the account information you were given at subscription time. Then, log in to your shell and cd to the directory where you uploaded Typo.
 
-h2. Configuring Typo
+<h2 id="configuringTypo">Configuring Typo</h2>
 
 In the install/config directory, there are starter datbase.yml.<database_name> files for popular servers.  Copy the appropriate one to database.yml and open it with your favourite text editor. Use your database information you were given by your web host.  Make sure the database you specify is available (it needs to be created separately).
 
@@ -40,7 +52,7 @@ Run Bundle:
 Next run rake db:migrate, and restart your Typo web application.
 <pre><code>rake db:migrate</code></pre>
 
-h3. Using MySQL
+<h3 id="configuringTypoWithMySQL">With MySQL</h3>
 
 You will more than likely use MySQL. If so, set the adapter line as "mysql", and your databse name on the "production" line. If your web hosting company has granted you with development and test databses, just fill in the appropriate lines.
 
@@ -48,7 +60,7 @@ Your configuration file should look like this :
 
 <pre>
 login: &login
-  adapter: mysql
+  adapter: mysql2
   host: localhost
   username: john_doe
   password: sikritpassword
@@ -66,7 +78,7 @@ production:
   <<: *login
 </pre>
 
-h3. Using PgSQL
+<h3 id="configuringTypoWithPgSQL">With PgSQL</h3>
 
 If you're using PgSQL, set the adapter line as "postgresql", and your database name on the "production" line. If your web hosting company has granted you with development and test databses, just fill in the appropriate lines.
 
@@ -90,7 +102,7 @@ production:
   <<: *login
 </pre> 
 
-h3. Using SQLite
+<h3 id="configuringTypoWithSQLite">Using SQLite</h3>
 
 If your hosting company has not given you any database, change quickly! But don't panic, you can still use Typo. Get your favourite towel and just fill in your database.yml file this way:
 
@@ -110,7 +122,7 @@ test:
   <<: *login
 </pre>
 
-h2. Troubleshooting
+<h2 id="troubleShooting">Troubleshooting</h2>
 
 Since Typo 6.0.4, you may encounter this kind of error:
 
