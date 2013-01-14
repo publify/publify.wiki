@@ -1,6 +1,7 @@
 If you want to define the number of articles in your index, you can set it in the Publishing options section:
 
-First go to the Settings tab on the Admin pages. Then, in the section General settings, find the header "Publishing options". Here you can define the number of articles in the index, and the number of articles in your rss/atom feed.
+# Go to the Settings tab in Admin
+# In the section "General settings", find the header "Publishing options" 
+# Here you can define the number of articles in the index, and the number of articles in your RSS/Atom feed.
 
 In this section you can also define whether the full article is shown in your feeds, or just an excerpt.
-
