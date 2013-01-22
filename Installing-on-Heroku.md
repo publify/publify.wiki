@@ -4,6 +4,7 @@ In order to install Typo on Heroku, you'll need to do some minor tweaks...
 
 Heroku does not seem to like custom Ruby in the top of the Gemfile. Remove all the custom Ruby code at the top of the Gemfile to detect the database adapter and just add gem "pg" after the gem rails.
 Heroku also needs the ruby to be declared, add `ruby "1.9.3"` after the source.
+Heroku will also boot your app on Webrick, the default Ruby web server, which is rather slow. Just add thin to get some free speed.
 
 The Gemfile should look like this:
 
@@ -12,6 +13,7 @@ The Gemfile should look like this:
     ruby '1.9.3'
 
     gem 'rails', '~> 3.2.11'
+    gem 'thin'
     gem 'pg'
     # ...
 
