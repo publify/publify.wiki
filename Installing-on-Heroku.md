@@ -1,0 +1,26 @@
+In order to install Typo on Heroku, you'll need to do some minor tweaks...
+
+## Gemfile
+
+Heroku does not seem to like custom Ruby in the top of the Gemfile. Remove all the custom Ruby code at the top of the Gemfile to detect the database adapter and just add gem "pg" after the gem rails.
+Heroku also needs the ruby to be declared, add `ruby "1.9.3"` after the source.
+
+The Gemfile should look like this:
+
+    source :rubygems
+
+    ruby '1.9.3'
+
+    gem 'rails', '~> 3.2.11'
+    gem 'pg'
+    # ...
+
+`bundle install` after the change.
+
+## Gemfile.lock
+
+Heroku needs Gemfile.lock to be in the Git repository. Remove Gemfile.lock from .gitignore and add it `git add .gitignore Gemfile.lock`
+
+## Assets precompile
+
+Add `config.assets.initialize_on_precompile = false` to config/environments/production.rb.
