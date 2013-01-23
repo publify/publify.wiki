@@ -25,4 +25,4 @@ Heroku needs Gemfile.lock to be in the Git repository. Remove Gemfile.lock from 
 
 ## Assets precompile
 
-Add `config.assets.initialize_on_precompile = false` to config/environments/production.rb.
+Add `config.assets.initialize_on_precompile = false` to config/application.rb.
