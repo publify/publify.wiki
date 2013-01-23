@@ -18,6 +18,7 @@ h2. User's guide
 * [[Defining the number of articles shown on the index or in the feed]]
 * [[Installing Typo Edge]]
 * [[Installing Typo on Debian and Ubuntu]]
+* [[Installing on Heroku]]
 
 h2. Enhance your blog
 * [[Sidebar plugins]]
