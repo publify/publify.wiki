@@ -22,7 +22,3 @@ The Gemfile should look like this:
 ## Gemfile.lock
 
 Heroku needs Gemfile.lock to be in the Git repository. Remove Gemfile.lock from .gitignore and add it `git add .gitignore Gemfile.lock`
-
-## Assets precompile
-
-Add `config.assets.initialize_on_precompile = false` to config/application.rb.
