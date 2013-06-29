@@ -1,4 +1,4 @@
-Since Typo in is a (fast)moving target, you might want to work with a stable code base to branch from.
+Since Typo is a (fast)moving target, you might want to work with a stable code base to branch from.
 
 Suppose you might want to work with Typo 5.2.0, you'd clone the repository or fork it on github and clone from your fork. I did the latter and added dfv/typo as a remote on my local clone. The remote is named "vanilla_typo" in my example.
 
