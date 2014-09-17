@@ -3,14 +3,14 @@ Welcome to Publify home.
 Since Publify, originally named Typo, has been in existence since March 2005,
 it is likely the oldest blogging platform in Rails. It has a full set of
 features you would expect from such an engine, which include powerful SEO
-capabilities, full themes, and plug-in extensions. You can download Publify as
-a source [tarball](http://publify.co/stable.tgz).
+capabilities, full themes, and plug-in extensions.
 
 Publify is (more or less) translated in: Danish, German, English, Spanish
 (Mexican), French, Hebrew, Italian, Japanese, Lituanian, Dutch, Polish,
 Romanian, Chinese (traditional)
 
-[**Download Publify**](http://publify.co/stable.tgz)
+You can download the latest release of Publify from the [release
+page](https://github.com/publify/publify/releases/latest).
 
 ## Online Demo
 
