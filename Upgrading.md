@@ -39,7 +39,7 @@ In these instructions, I'm going to assume you're running your blog on a product
 First, unpack the tarball to a new directory. I'm assuming your upgrading to release 8.0.1. If not, replace the release file name with the actual file name.
 
 ```
-$ tar xvzf publify-8.0.1.tar.gz 
+$ tar xvzf publify-8.0.1.tar.gz
 ```
 
 Next, rename your whole blog directory to some safe place and replace it with the new one.
@@ -58,7 +58,7 @@ $ mv old_blog/config/database.yml blog_path/config
 $ ...
 ```
 
-Check that your Web server has the right to write your blog install, then restart your blog instance. 
+Check that your Web server has the right to write your blog install, then restart your blog instance.
 
 ### Upgrading the Database
 
