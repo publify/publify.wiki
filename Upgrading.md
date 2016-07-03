@@ -8,15 +8,21 @@ This limitations was chosen to avoid having to keep around and maintain an ever 
 
 It is highly recommended you upgrade regularly, since the longer you wait, the more steps the upgrade will take. Also, upgrading ensures security issues will be fixed.
 
-## Upgrading from Publify 7
+## Upgrading to the latest version of Publify 8
 
-From Publify 7 (either 7.0.0 or 7.1.0), you can upgrade to versions 8.0, 8.0.1 and 8.0.2, and upcoming 8.1.
+If you're already using a version of Publify in the 8.x series, you can upgrade to its latest version using the general upgrade instructions below.
 
-Before you begin, make sure you read the announcements for [release 8.0](http://blog.publify.co/publify-8-0.html), [release 8.0.1](http://blog.publify.co/ann-publify-8-0-1-has-been-released.html) and [release 8.0.2](http://blog.publify.co/release-of-publify-8-0-2.html).
+Please also read the relevant release announcements listed in the next section.
+
+## Upgrading from Publify 7 to Publify 8
+
+From Publify 7 (either 7.0.0 or 7.1.0), you should be able to upgrade to any version in the 8.x series.
+
+Before you begin, make sure you read the announcements for [release 8.0](http://blog.publify.co/publify-8-0.html), [release 8.0.1](http://blog.publify.co/ann-publify-8-0-1-has-been-released.html), [release 8.0.2](http://blog.publify.co/release-of-publify-8-0-2.html), [release 8.1.0](http://blog.publify.co/publify-8-1-0.html), [release 8.1.1](http://blog.publify.co/publify-8-1-1-rails-4-bug-fix.html), [release 8.2.0](http://blog.publify.co/publify-8-2-0-rails-4-2.html), and [release 8.3.0](http://blog.publify.co/publify-8-3-0-changes-are-coming.html).
 
 Then, see below for general upgrade instructions.
 
-## Upgrading from Typo 6
+## Upgrading from Typo 6 to Publify 7.
 
 From Typo 6, you first have to migrate to Publify 7.
 
