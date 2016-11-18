@@ -8,6 +8,12 @@ This limitations was chosen to avoid having to keep around and maintain an ever 
 
 It is highly recommended you upgrade regularly, since the longer you wait, the more steps the upgrade will take. Also, upgrading ensures security issues will be fixed.
 
+## Upgrading to upcoming Publify 9
+
+**Note:** Publify 9 is not officially out yet, so running it in production is not yet recommended!
+
+Publify 9 uses the default Rails system for setting secret values. This means that you'll have to set the `SECRET_KEY_BASE` environment value to some secret value. You can do this by configuring your web server to set it, by using a tool like `dotenv`, or, on Heroku, by adding it to the set of values using the web interface.
+
 ## Upgrading to the latest version of Publify 8
 
 If you're already using a version of Publify in the 8.x series, you can upgrade to its latest version using the general upgrade instructions below.
