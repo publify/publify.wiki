@@ -14,6 +14,8 @@ It is highly recommended you upgrade regularly, since the longer you wait, the m
 
 Publify 9 uses the default Rails system for setting secret values. This means that you'll have to set the `SECRET_KEY_BASE` environment value to some secret value. You can do this by configuring your web server to set it, by using a tool like `dotenv`, or, on Heroku, by adding it to the set of values using the web interface.
 
+For the smoothest transition, you can look in your existing `config/secret.token` for the exisiting secret and re-use that. This will keep sessions and Devise' password reset tokens working.
+
 ## Upgrading to the latest version of Publify 8
 
 If you're already using a version of Publify in the 8.x series, you can upgrade to its latest version using the general upgrade instructions below.
