@@ -21,7 +21,7 @@ version so may be ahead of time on the Gem.
 
 * [[Upgrading]]
 
-The following guids are mostly outdated:
+The following guides are mostly outdated:
 
 * [[Installing Typo]]
 * [[Upgrading to Typo 6.0]]
