@@ -19,7 +19,9 @@ version so may be ahead of time on the Gem.
 
 ## User's guide
 
+* [[Installing Publify]]
 * [[Upgrading]]
+* [[Installing Publify in a sub-URI]]
 
 The following guides are mostly outdated:
 
