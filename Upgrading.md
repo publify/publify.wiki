@@ -8,11 +8,11 @@ This limitations was chosen to avoid having to keep around and maintain an ever 
 
 It is highly recommended you upgrade regularly, since the longer you wait, the more steps the upgrade will take. Also, upgrading ensures security issues will be fixed.
 
-## Upgrading to upcoming Publify 9
+## Upgrading to Publify 9.0
 
-**Note:** Publify 9 is not officially out yet, so running it in production is not yet recommended!
+Please note that Publify 9.0 uses Rails 5.0 and drops support for Ruby 2.1. Also, it is recommended that you make sure you're up-to-date with the latest release in the 8.x series: 8.3.3.
 
-Publify 9 uses the default Rails system for setting secret values. This means that you'll have to set the `SECRET_KEY_BASE` environment value to some secret value. You can do this by configuring your web server to set it, by using a tool like `dotenv`, or, on Heroku, by adding it to the set of values using the web interface.
+Publify 9.0 uses the default Rails system for setting secret values. This means that you'll have to set the `SECRET_KEY_BASE` environment value to some secret value. You can do this by configuring your web server to set it, by using a tool like `dotenv`, or, on Heroku, by adding it to the set of values using the web interface.
 
 For the smoothest transition, you can look in your existing `config/secret.token` for the exisiting secret and re-use that. This will keep sessions and Devise' password reset tokens working.
 
