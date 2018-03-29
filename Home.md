@@ -14,8 +14,8 @@ page](https://github.com/publify/publify/releases/latest).
 
 ## Online Demo
 
-Our [online demo](http://demo.publify.co) is running the latest development
-version so may be ahead of time on the Gem.
+~Our [online demo](http://demo.publify.co) is running the latest development
+version so may be ahead of time on the Gem.~
 
 ## User's guide
 
