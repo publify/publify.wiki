@@ -14,8 +14,8 @@ page](https://github.com/publify/publify/releases/latest).
 
 ## Online Demo
 
-~Our [online demo](http://demo.publify.co) is running the latest development
-version so may be ahead of time on the Gem.~
+Our [online demo](https://demo-publify.herokuapp.com/) is running the latest development
+version so may be ahead of time on the release.
 
 ## User's guide
 
@@ -41,7 +41,6 @@ The following guides are mostly outdated:
 
 * **[Issue list](https://github.com/publify/publify/issues)**
 * **[[Frequently Asked Questions]]**
-* [Official Publify blog](http://blog.publify.co)
 
 ## Get help
 
