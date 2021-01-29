@@ -48,7 +48,7 @@ Then, see below for general upgrade instructions.
 
 From Typo 6, you first have to migrate to Publify 7.
 
-Make sure you first read the announcement of the [change from Typo to Publify](http://blog.publify.co/good-bye-typo-welcome-publify.html).
+Make sure you first read the announcement of the [change from Typo to Publify](https://web.archive.org/web/20161112011234/http://blog.publify.co/good-bye-typo-welcome-publify.html).
 
 Then, see below for general instructions.
 
