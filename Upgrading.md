@@ -1,10 +1,20 @@
 ## Policy
 
-It should always be possible to upgrade to the next major version in one step.
+### Policy for 9.x and up
 
-So, it should be possible to upgrade from any version 6 to version 7, but not straight to version 8.
+Starting with the 9.x series, the upgrade policy is as follows
 
-This limitations was chosen to avoid having to keep around and maintain an ever increasing baggage of migrations.
+- It should always be possible to upgrade to the next minor version in one step.
+  So, it should be possible to upgrade from any version 9.1.x to version 9.2, but not straight to (future) version 10.
+- Minor versions may include Rails upgrades and removal of deprecated features.
+- Older database migrations may be removed when a new major version comes out
+
+### Policy up to and including 9.0
+
+- It should always be possible to upgrade to the next major version in one step.
+  So, it should be possible to upgrade from any version 6 to version 7, but not straight to version 8.
+
+  This limitations was chosen to avoid having to keep around and maintain an ever increasing baggage of migrations.
 
 It is highly recommended you upgrade regularly, since the longer you wait, the more steps the upgrade will take. Also, upgrading ensures security issues will be fixed.
 
