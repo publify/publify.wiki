@@ -68,9 +68,12 @@ You must first [[upgrade to Typo 6|Upgrading to Typo 6.0]].
 
 ## General Instructions
 
-First, stop your blog installation. We don't want any changes to the database while upgrading.
-
 In these instructions, I'm going to assume you're running your blog on a production environment. If not, replace `production` with your chosen environment.
+
+### Preparation
+
+- First, stop your blog installation. We don't want any changes to the database while upgrading.
+- Next, create a backup of your database so you can go back if something goes wrong.
 
 ### Upgrading the Files
 
