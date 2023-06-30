@@ -20,15 +20,25 @@ It is highly recommended you upgrade regularly, since the longer you wait, the m
 
 ## Version-specific instructions
 
+### Upgrading to Publify 10.0
+
+[Publify 10.0](https://github.com/publify/publify/releases/tag/v10.0.0) uses Rails 6.1 and requires at least Ruby version 2.7. To upgrade, make sure you've done the following:
+
+- Upgraded Publify to at least version 9.2
+- Upgraded Ruby to at least version 2.7
+- Migrated any existing posts that use the Textile text filter by running `bundle exec rake publify:textile_to_markdown`
+
+Once you've dont that, follow the instructions in the section [General Instructions](#general-instructions) below.
+
 ### Upgrading to Publify 9.2
 
-[Publify 9.2](https://github.com/publify/publify/releases/tag/v9.2.0) uses Rails 5.2 and requires at least Ruby version 2.4. To upgrade, make sure you've upgraded to at least version 9.0, are using at least Ruby version 2.4, and then follow the generic instructions below.
+[Publify 9.2](https://github.com/publify/publify/releases/tag/v9.2.0) uses Rails 5.2 and requires at least Ruby version 2.4. To upgrade, make sure you've upgraded to at least version 9.1, are using at least Ruby version 2.4, and then follow the [generic instructions](#general-instructions) below.
 
 Additionally, you may need to make some adjustments: If you have any mail configuration in `mail.yml`, you will need to move those settings to `config/environments/production.rb`. If you have configured your timezone using `timezone.yml`, you will need to move that configuration to `config/application.rb`.
 
 ### Upgrading to Publify 9.1
 
-[Publify 9.1](https://github.com/publify/publify/releases/tag/v9.1.0) uses Rails 5.1 and requires at least Ruby version 2.2. To upgrade, make sure you've upgraded to at least version 9.0, are using at least Ruby version 2.2, and then follow the generic instructions below.
+[Publify 9.1](https://github.com/publify/publify/releases/tag/v9.1.0) uses Rails 5.1 and requires at least Ruby version 2.2. To upgrade, make sure you've upgraded to at least version 9.0, are using at least Ruby version 2.2, and then follow the [generic instructions](#general-instructions) below.
 
 ### Upgrading to Publify 9.0
 
