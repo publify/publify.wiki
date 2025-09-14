@@ -14,8 +14,8 @@ page](https://github.com/publify/publify/releases/latest).
 
 ## Online Demo
 
-Our [online demo](https://demo-publify.herokuapp.com/) is running the latest development
-version so may be ahead of time on the release.
+Our [online demo](https://publify-demo.fly.dev/) is usually running the latest release but may be running a development
+version in the run-up to a new release.
 
 ## User's guide
 
